@@ -1133,5 +1133,24 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+}0/* NOXARA REGISTRATION BUTTON */
+
+.register-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 16px 35px;
+    background: #fff;
+    color: #000;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    transition: 0.3s ease;
 }
+
+.register-btn:hover {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #fff;
 }
+</a>
