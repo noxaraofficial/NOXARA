@@ -413,5 +413,725 @@ footer p {
 
     .artist-card img {
         height: 350px;
+    }/* NOXARA ANECDOTE EVENT */
+
+.event-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: #0b0b0b;
+    border: 1px solid #333;
+}
+
+.event-poster {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+    display: block;
+}
+
+.event-info {
+    text-align: left;
+}
+
+.event-info h2 {
+    font-size: 55px;
+    letter-spacing: 6px;
+    color: #fff;
+    margin: 15px 0;
+}
+
+.event-info h3 {
+    color: #ddd;
+    letter-spacing: 3px;
+}
+
+.event-djs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.event-djs span {
+    padding: 15px;
+    border: 1px solid #444;
+    color: #fff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.event-djs span:hover {
+    background: #fff;
+    color: #000;
+}
+
+.event-location,
+.event-time {
+    border-top: 1px solid #444;
+    padding: 20px 0;
+    margin-top: 15px;
+}
+
+.event-location p,
+.event-time p {
+    color: #999;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.event-location h3,
+.event-time h3 {
+    color: #fff;
+    font-size: 23px;
+}
+
+@media (max-width: 768px) {
+    .event-feature {
+        grid-template-columns: 1fr;
+        padding: 15px;
     }
+
+    .event-info h2 {
+        font-size: 38px;
+    }
+
+    .event-djs {
+        grid-template-columns: 1fr;
+    }
+}/* NOXARA ANECDOTE EVENT */
+
+.event-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: #0b0b0b;
+    border: 1px solid #333;
+}
+
+.event-poster {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+    display: block;
+}
+
+.event-info {
+    text-align: left;
+}
+
+.event-info h2 {
+    font-size: 55px;
+    letter-spacing: 6px;
+    color: #fff;
+    margin: 15px 0;
+}
+
+.event-info h3 {
+    color: #ddd;
+    letter-spacing: 3px;
+}
+
+.event-djs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.event-djs span {
+    padding: 15px;
+    border: 1px solid #444;
+    color: #fff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.event-djs span:hover {
+    background: #fff;
+    color: #000;
+}
+
+.event-location,
+.event-time {
+    border-top: 1px solid #444;
+    padding: 20px 0;
+    margin-top: 15px;
+}
+
+.event-location p,
+.event-time p {
+    color: #999;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.event-location h3,
+.event-time h3 {
+    color: #fff;
+    font-size: 23px;
+}
+
+@media (max-width: 768px) {
+    .event-feature {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .event-info h2 {
+        font-size: 38px;
+    }
+
+    .event-djs {
+        grid-template-columns: 1fr;
+    }/* NOXARA ANECDOTE EVENT */
+
+.event-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: #0b0b0b;
+    border: 1px solid #333;
+}
+
+.event-poster {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+    display: block;
+}
+
+.event-info {
+    text-align: left;
+}
+
+.event-info h2 {
+    font-size: 55px;
+    letter-spacing: 6px;
+    color: #fff;
+    margin: 15px 0;
+}
+
+.event-info h3 {
+    color: #ddd;
+    letter-spacing: 3px;
+}
+
+.event-djs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.event-djs span {
+    padding: 15px;
+    border: 1px solid #444;
+    color: #fff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.event-djs span:hover {
+    background: #fff;
+    color: #000;
+}
+
+.event-location,
+.event-time {
+    border-top: 1px solid #444;
+    padding: 20px 0;
+    margin-top: 15px;
+}
+
+.event-location p,
+.event-time p {
+    color: #999;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.event-location h3,
+.event-time h3 {
+    color: #fff;
+    font-size: 23px;
+}
+
+@media (max-width: 768px) {
+    .event-feature {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .event-info h2 {
+        font-size: 38px;
+    }
+
+    .event-djs {
+        grid-template-columns: 1fr;
+    }
+}/* NOXARA ANECDOTE EVENT */
+
+.event-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: #0b0b0b;
+    border: 1px solid #333;
+}
+
+.event-poster {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+    display: block;
+}
+
+.event-info {
+    text-align: left;
+}
+
+.event-info h2 {
+    font-size: 55px;
+    letter-spacing: 6px;
+    color: #fff;
+    margin: 15px 0;
+}
+
+.event-info h3 {
+    color: #ddd;
+    letter-spacing: 3px;
+}
+
+.event-djs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.event-djs span {
+    padding: 15px;
+    border: 1px solid #444;
+    color: #fff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.event-djs span:hover {
+    background: #fff;
+    color: #000;
+}
+
+.event-location,
+.event-time {
+    border-top: 1px solid #444;
+    padding: 20px 0;
+    margin-top: 15px;
+}
+
+.event-location p,
+.event-time p {
+    color: #999;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.event-location h3,
+.event-time h3 {
+    color: #fff;
+    font-size: 23px;
+}
+
+@media (max-width: 768px) {
+    .event-feature {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .event-info h2 {
+        font-size: 38px;
+    }
+
+    .event-djs {
+        grid-template-columns: 1fr;
+    }
+}/* NOXARA ANECDOTE EVENT */
+
+.event-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: #0b0b0b;
+    border: 1px solid #333;
+}
+
+.event-poster {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+    display: block;
+}
+
+.event-info {
+    text-align: left;
+}
+
+.event-info h2 {
+    font-size: 55px;
+    letter-spacing: 6px;
+    color: #fff;
+    margin: 15px 0;
+}
+
+.event-info h3 {
+    color: #ddd;
+    letter-spacing: 3px;
+}
+
+.event-djs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.event-djs span {
+    padding: 15px;
+    border: 1px solid #444;
+    color: #fff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.event-djs span:hover {
+    background: #fff;
+    color: #000;
+}
+
+.event-location,
+.event-time {
+    border-top: 1px solid #444;
+    padding: 20px 0;
+    margin-top: 15px;
+}
+
+.event-location p,
+.event-time p {
+    color: #999;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.event-location h3,
+.event-time h3 {
+    color: #fff;
+    font-size: 23px;
+}
+
+@media (max-width: 768px) {
+    .event-feature {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .event-info h2 {
+        font-size: 38px;
+    }
+
+    .event-djs {
+        grid-template-columns: 1fr;
+    }
+}/* NOXARA ANECDOTE EVENT */
+
+.event-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: #0b0b0b;
+    border: 1px solid #333;
+}
+
+.event-poster {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+    display: block;
+}
+
+.event-info {
+    text-align: left;
+}
+
+.event-info h2 {
+    font-size: 55px;
+    letter-spacing: 6px;
+    color: #fff;
+    margin: 15px 0;
+}
+
+.event-info h3 {
+    color: #ddd;
+    letter-spacing: 3px;
+}
+
+.event-djs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.event-djs span {
+    padding: 15px;
+    border: 1px solid #444;
+    color: #fff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.event-djs span:hover {
+    background: #fff;
+    color: #000;
+}
+
+.event-location,
+.event-time {
+    border-top: 1px solid #444;
+    padding: 20px 0;
+    margin-top: 15px;
+}
+
+.event-location p,
+.event-time p {
+    color: #999;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.event-location h3,
+.event-time h3 {
+    color: #fff;
+    font-size: 23px;
+}
+
+@media (max-width: 768px) {
+    .event-feature {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .event-info h2 {
+        font-size: 38px;
+    }
+
+    .event-djs {
+        grid-template-columns: 1fr;
+    }
+}/* NOXARA ANECDOTE EVENT */
+
+.event-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: #0b0b0b;
+    border: 1px solid #333;
+}
+
+.event-poster {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+    display: block;
+}
+
+.event-info {
+    text-align: left;
+}
+
+.event-info h2 {
+    font-size: 55px;
+    letter-spacing: 6px;
+    color: #fff;
+    margin: 15px 0;
+}
+
+.event-info h3 {
+    color: #ddd;
+    letter-spacing: 3px;
+}
+
+.event-djs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.event-djs span {
+    padding: 15px;
+    border: 1px solid #444;
+    color: #fff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.event-djs span:hover {
+    background: #fff;
+    color: #000;
+}
+
+.event-location,
+.event-time {
+    border-top: 1px solid #444;
+    padding: 20px 0;
+    margin-top: 15px;
+}
+
+.event-location p,
+.event-time p {
+    color: #999;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.event-location h3,
+.event-time h3 {
+    color: #fff;
+    font-size: 23px;
+}
+
+@media (max-width: 768px) {
+    .event-feature {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .event-info h2 {
+        font-size: 38px;
+    }
+
+    .event-djs {
+        grid-template-columns: 1fr;
+    }
+}/* NOXARA ANECDOTE EVENT */
+
+.event-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: #0b0b0b;
+    border: 1px solid #333;
+}
+
+.event-poster {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+    display: block;
+}
+
+.event-info {
+    text-align: left;
+}
+
+.event-info h2 {
+    font-size: 55px;
+    letter-spacing: 6px;
+    color: #fff;
+    margin: 15px 0;
+}
+
+.event-info h3 {
+    color: #ddd;
+    letter-spacing: 3px;
+}
+
+.event-djs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.event-djs span {
+    padding: 15px;
+    border: 1px solid #444;
+    color: #fff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.event-djs span:hover {
+    background: #fff;
+    color: #000;
+}
+
+.event-location,
+.event-time {
+    border-top: 1px solid #444;
+    padding: 20px 0;
+    margin-top: 15px;
+}
+
+.event-location p,
+.event-time p {
+    color: #999;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.event-location h3,
+.event-time h3 {
+    color: #fff;
+    font-size: 23px;
+}
+
+@media (max-width: 768px) {
+    .event-feature {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .event-info h2 {
+        font-size: 38px;
+    }
+
+    .event-djs {
+        grid-template-columns: 1fr;
+    }
+}
+}
 }
